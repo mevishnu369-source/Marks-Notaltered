@@ -1,0 +1,6 @@
+{
+  "name": "BMS – Secure Student Marks Management System",
+  "description": "A Tamper-Evident Academic Records and Examination Management Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
